@@ -1,6 +1,5 @@
-import { useState } from 'react'
 import { Toaster } from 'react-hot-toast'
-import WireframeGenerator from './components/WireframeGenerator'
+import IntelligentWireframeGenerator from './components/IntelligentWireframeGenerator'
 import Header from './components/Header'
 
 function App() {
@@ -8,7 +7,7 @@ function App() {
     <div className="min-h-screen bg-gray-50">
       <Header />
       <main className="container mx-auto px-4 py-8">
-        <WireframeGenerator />
+        <IntelligentWireframeGenerator />
       </main>
       <Toaster position="top-right" />
     </div>

@@ -53,7 +53,7 @@ if __name__ == "__main__":
     uvicorn.run(
         "main_new:app",
         host=settings.api_host,
-        port=8000, 
+        port=settings.api_port, 
         reload=settings.debug,
         log_level=settings.log_level.lower()
     )
